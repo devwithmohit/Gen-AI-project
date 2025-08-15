@@ -1,0 +1,24 @@
+Project Goal
+
+Create a program that reads a text corpus (such as a book, a Wikipedia article, or your own writing), builds a probabilistic model from it, and then generates coherent-looking sentences using Markov chains.
+
+Markov Chain — Simple Explanation
+
+A Markov Chain is a mathematical system that moves through a sequence of states, where the next state depends only on the current state, not the entire history. This is called the Markov Property.
+
+In this context, the next word depends only on the current state (or a fixed number of previous words), not the whole history.
+
+Order of the model:
+
+Order 1: The next word depends on the current word.
+
+Order 2: The next word depends on the last two words.
+
+A Markov Model is a mathematical representation of a Markov Chain, where we:
+
+- Define states (e.g., words, weather conditions)
+- Store transition probabilities (in matrix form)
+
+Input: alice.txt (source text)
+Process: Clean & tokenize → Build Markov model → Generate sentence
+Output: Randomly generated sentence printed to

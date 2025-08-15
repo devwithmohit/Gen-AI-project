@@ -1,0 +1,4 @@
+nltk
+translate
+TextBlob
+scikit-learn
